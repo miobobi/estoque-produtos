@@ -1,0 +1,13 @@
+:root{
+  --primary:#4f46e5;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+}
+body{ background: var(--bg); font-family: Inter, system-ui, Arial; }
+.sidebar{ width: 220px; background: linear-gradient(180deg, #0f172a, #111827); color: #e6eef8; min-height: 100vh; }
+.sidebar a{ color: #c7d2fe; text-decoration: none; display:block; padding:10px 16px; border-radius:8px; }
+.sidebar a.active, .sidebar a:hover{ background: rgba(255,255,255,0.03); color: #fff; }
+.main-content{ padding:24px; }
+.card-stat{ background: var(--card); border-radius:12px; padding:20px; box-shadow:0 6px 18px rgba(15,23,42,0.08); }
+.table-actions button{ margin-right:6px; }
+@media (max-width:767px){ .sidebar{ display:none; } }
