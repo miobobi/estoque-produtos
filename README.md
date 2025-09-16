@@ -4,8 +4,6 @@
 [![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
 
 CRUD de produtos em React, com persistência via `localStorage` e interface limpa.
-Login: admin
-Senha: 123
 
 ---
 
@@ -15,6 +13,7 @@ Senha: 123
 - Persistência local via `localStorage`  
 - Ordenação por nome ou data  
 - Design responsivo
+- Login simulado: Login: admin; Senha: 123
 
 ---
 
